@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Los Pollos Hermanos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@400;500&display=swap"
+        rel="stylesheet">
+    <style>
+        /* Specific styles for Contact page */
+        .contact-section {
+            padding: 80px 0;
+            background-color: white;
+            text-align: center;
+        }
+
+        .contact-card {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: var(--bg-light);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-card h2 {
+            font-family: var(--font-heading);
+            font-size: 2.2rem;
+            color: var(--primary-red);
+            margin-bottom: 30px;
+            text-transform: uppercase;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 1.2rem;
+            color: var(--text-dark);
+            text-decoration: none;
+            padding: 15px 30px;
+            background-color: white;
+            border-radius: 50px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+            width: 100%;
+            max-width: 400px;
+            justify-content: center;
+        }
+
+        .contact-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+            color: var(--accent-blue);
+        }
+
+        .contact-icon {
+            width: 24px;
+            height: 24px;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="main-header slim-header">
+        <div class="container header-content">
+            <div class="header-left">
+                <div class="hamburger-menu" id="hamburger-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <!-- 3 lines along the left side of the title as requested -->
+                <div class="logo-text">Los Pollos Hermanos</div>
+            </div>
+
+            <!-- New Centered Navigation -->
+            <nav class="header-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#menu" id="nav-menu-link">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+
+            <div class="cart-icon" id="cart-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="9" cy="21" r="1" />
+                    <circle cx="20" cy="21" r="1" />
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+                </svg>
+                <span class="cart-count">0</span>
+            </div>
+        </div>
+        </div>
+    </header>
+
+    <!-- Side Navigation -->
+    <div class="side-nav" id="side-nav">
+        <button class="close-nav" id="close-nav">&times;</button>
+        <ul>
+            <!-- Only Login, Sign Up, Help as requested -->
+            <li><a href="login.html">Login</a></li>
+            <li><a href="signup.html">Sign Up</a></li>
+            <li><a href="help.html">Help</a></li>
+        </ul>
+    </div>
+
+    <section class="hero centered-hero">
+        <div class="container hero-content">
+            <img src="assets/Los_Pollos_Hermanos_logo.png" alt="Los Pollos Hermanos Logo" class="hero-logo">
+            <h1>Contact Us</h1>
+            <p>We'd love to hear from you.</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <section class="contact-section">
+            <div class="contact-card">
+                <h2>Get in Touch</h2>
+                <div class="contact-info">
+                    <a href="mailto:anweshpurohit018@gmail.com" class="contact-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="contact-icon" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                        </svg>
+                        anweshpurohit018@gmail.com
+                    </a>
+                    <a href="https://github.com/AnweshPurohit" target="_blank" rel="noopener noreferrer"
+                        class="contact-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="contact-icon" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                        </svg>
+                        github.com/AnweshPurohit
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 Los Pollos Hermanos. All rights reserved.</p>
+            <p>This is a demo project.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Order</h3>
+            <button class="close-btn" id="close-cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be rendered here -->
+            <p class="empty-cart-msg">Your cart is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">$0.00</span>
+            </div>
+            <button class="btn btn-primary btn-block" id="checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

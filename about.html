@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Los Pollos Hermanos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@400;500&display=swap"
+        rel="stylesheet">
+    <style>
+        /* Specific styles for About page */
+        .about-section {
+            padding: 60px 0;
+            background-color: white;
+        }
+
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .about-content h2 {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            color: var(--primary-red);
+            margin-bottom: 30px;
+            text-transform: uppercase;
+        }
+
+        .about-content p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 25px;
+            color: var(--text-dark);
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .value-card {
+            background-color: var(--bg-light);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+
+        .value-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .value-card h3 {
+            font-family: var(--font-heading);
+            color: var(--accent-blue);
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="main-header slim-header">
+        <div class="container header-content">
+            <div class="header-left">
+                <div class="hamburger-menu" id="hamburger-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <!-- 3 lines along the left side of the title as requested -->
+                <div class="logo-text">Los Pollos Hermanos</div>
+            </div>
+
+            <!-- New Centered Navigation -->
+            <nav class="header-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#menu" id="nav-menu-link">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+
+            <div class="cart-icon" id="cart-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="9" cy="21" r="1" />
+                    <circle cx="20" cy="21" r="1" />
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+                </svg>
+                <span class="cart-count">0</span>
+            </div>
+        </div>
+        </div>
+    </header>
+
+    <!-- Side Navigation -->
+    <div class="side-nav" id="side-nav">
+        <button class="close-nav" id="close-nav">&times;</button>
+        <ul>
+            <!-- Only Login, Sign Up, Help as requested -->
+            <li><a href="login.html">Login</a></li>
+            <li><a href="signup.html">Sign Up</a></li>
+            <li><a href="help.html">Help</a></li>
+        </ul>
+    </div>
+
+    <section class="hero centered-hero">
+        <div class="container hero-content">
+            <img src="assets/Los_Pollos_Hermanos_logo.png" alt="Los Pollos Hermanos Logo" class="hero-logo">
+            <h1>About Us</h1>
+            <p>The finest ingredients. The tenderest chicken. The best people.</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <section class="about-section">
+            <div class="about-content">
+                <h2>Our Story</h2>
+                <p>
+                    Los Pollos Hermanos (The Chicken Brothers) was founded by Gus Fring and Anwesh Purohit with a simple
+                    mission: to serve the best fried chicken with the warmth and hospitality of a family gathering. What
+                    started as a small venture in Mexico has grown into a beloved chain across the Southwest.
+                </p>
+                <p>
+                    We believe in doing things the right way. That means slow-marinating our chicken in a secret blend
+                    of herbs and spices, frying it to golden perfection, and serving it with a smile. At Los Pollos
+                    Hermanos, you are not just a customer; you are part of the family.
+                </p>
+
+                <div class="values-grid">
+                    <div class="value-card">
+                        <h3>Tradition</h3>
+                        <p>Recipes passed down through generations, preserving the authentic taste that started it all.
+                        </p>
+                    </div>
+                    <div class="value-card">
+                        <h3>Quality</h3>
+                        <p>We use only the freshest ingredients. No shortcuts, no compromises. Just pure deliciousness.
+                        </p>
+                    </div>
+                    <div class="value-card">
+                        <h3>Community</h3>
+                        <p>We are proud to serve our community and support local initiatives. We are always here for
+                            you.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 Los Pollos Hermanos. All rights reserved.</p>
+            <p>This is a demo project.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Order</h3>
+            <button class="close-btn" id="close-cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be rendered here -->
+            <p class="empty-cart-msg">Your cart is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">$0.00</span>
+            </div>
+            <button class="btn btn-primary btn-block" id="checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
